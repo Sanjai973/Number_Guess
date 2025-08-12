@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>You Win!</title>
+  </head>
+  <body>
+    <link rel="stylesheet" href="style.css" />
+    <center>
+      <h1>🎉 You guessed it right! 🎉</h1>
+      <p>The number was: <span id="num"></span></p>
+      <img src="image/win image1.png" alt="You Win!" width="200" height="200" />
+      <img src="image/win 2.png" alt="You Win!" width="200" height="200" />
+    </center>
+
+    <script>
+      document.getElementById("num").innerText =
+        localStorage.getItem("winningNumber");
+    </script>
+  </body>
+</html>
